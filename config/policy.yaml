@@ -1,0 +1,11 @@
+default: deny
+
+tools:
+  list_events: auto
+  create_event: ask
+  list_containers: auto
+  container_logs: auto
+  restart_container: ask
+
+taint_sources: [container_logs]
+approval_ttl_s: 600

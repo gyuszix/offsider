@@ -1,0 +1,12 @@
+servers:
+  calendar:
+    transport: stdio
+    command: uv
+    args: [run, python, mcp_servers/calendar.py]
+    env: [CALENDAR_CREDENTIALS]
+
+  docker:
+    transport: stdio
+    command: uv
+    args: [run, python, mcp_servers/docker.py]
+    env: [DOCKER_HOST]
